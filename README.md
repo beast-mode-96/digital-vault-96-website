@@ -1,5 +1,5 @@
 # 96 Digital Vault & Security Controller — Website (Public)
 
-Public landing page for 96 Digital Vault & Security Controller, powered by MSR-4096.
+Premium public website: home, security, download, privacy and terms pages, one shared theme (`theme.css`).
 
-Status: architecture and Phase 1 prototype stage. Not a production security application; no security guarantee is claimed.
+Status: working Android prototype v0.5, not production. Test data only; no security guarantee is claimed.

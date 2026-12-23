@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070b18;color:#eef1ff;line-height:1.6}
+a{color:#f5b301}header{position:sticky;top:0;background:rgba(7,11,24,.94);border-bottom:1px solid #232c52;z-index:5}
+.nav{max-width:1080px;margin:auto;padding:14px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:800;color:#fff;text-decoration:none;margin-right:auto}.brand span{color:#f5b301}
+.nav a{color:#cdd6ff;text-decoration:none;font-size:.95rem}.nav a:hover{color:#f5b301}
+main{max-width:1080px;margin:auto;padding:56px 20px 72px}
+.badge{display:inline-block;background:#f5b301;color:#111;padding:5px 12px;border-radius:999px;font-weight:700;font-size:.85rem}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;margin:18px 0}h2{margin-top:44px}
+.lead{font-size:1.15rem;color:#cdd6ff;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:28px 0}
+.card{background:#111936;border:1px solid #27335f;border-radius:16px;padding:22px}
+.card h3{margin-top:0;color:#fff}.card p{color:#cdd6ff}
+.btn{display:inline-block;background:#f5b301;color:#111;font-weight:800;padding:13px 22px;border-radius:12px;text-decoration:none;margin:8px 10px 8px 0}
+.btn.ghost{background:transparent;color:#f5b301;border:1px solid #f5b301}
+.notice{border-left:4px solid #f5b301;background:#151c36;padding:16px 20px;border-radius:0 12px 12px 0;margin:28px 0}
+code{word-break:break-all;background:#0b1020;padding:2px 6px;border-radius:6px}
+footer{border-top:1px solid #232c52;color:#93a0cf}footer div{max-width:1080px;margin:auto;padding:24px 20px;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:#cdd6ff;text-decoration:none}
+@media(max-width:560px){main{padding-top:36px}.nav{gap:12px}.btn{display:block;text-align:center}}

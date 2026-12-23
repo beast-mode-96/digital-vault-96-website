@@ -1,26 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>96 Digital Vault &amp; Security Controller — Powered by MSR-4096</title>
-<style>
-body{font-family:system-ui,sans-serif;margin:0;background:#0b1020;color:#eef1ff}
-main{max-width:760px;margin:0 auto;padding:48px 20px}
-h1{font-size:2rem;line-height:1.2}.badge{display:inline-block;background:#f5b301;color:#111;padding:4px 10px;border-radius:999px;font-weight:700}
-.card{background:#151c36;border:1px solid #2a3560;border-radius:14px;padding:18px;margin:14px 0}
-small{color:#aab4d8}
-</style>
-</head>
-<body>
-<main>
-<p class="badge">Architecture &amp; prototype stage</p>
-<h1>96 Digital Vault &amp; Security Controller</h1>
-<p>Powered by MSR-4096. A personal digital vault for passwords, cards, passkeys, secure files and notes, with mobile security controls.</p>
-<div class="card"><strong>3-of-3 authorization</strong><p>Client server, trusted device and MSR server each approve independently before the vault unlocks. No single party can open it alone.</p></div>
-<div class="card"><strong>Encrypted on your device</strong><p>Vault records are designed for AES-256-GCM local encryption. The MSR server never receives your saved passwords.</p></div>
-<div class="card"><strong>Honest status</strong><p>This product is in architecture and Phase 1 prototype development. It is not a production security application yet, and no security guarantee is claimed. Independent audit is part of the roadmap before any production release.</p></div>
-<small>96 Digital Vault &amp; Security Controller · Powered by MSR-4096</small>
-</main>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="96 Digital Vault and Security Controller, powered by MSR-4096. Prototype stage."><title>Home — 96 Digital Vault</title><link rel="stylesheet" href="theme.css"></head><body><header><nav class="nav"><a class="brand" href="index.html">96 <span>Digital Vault</span></a><a href="index.html">Home</a><a href="security.html">Security</a><a href="download.html">Download</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header><main><span class="badge">Prototype — test data only</span>
+<h1>Your passwords, locked on your phone. Guarded by 96.</h1>
+<p class="lead">96 Digital Vault &amp; Security Controller keeps passwords and secure notes encrypted on your Android phone, with fingerprint unlock, autofill, encrypted backup, and MSR-4096 device verification for sensitive actions.</p>
+<a class="btn" href="download.html">Get the prototype</a><a class="btn ghost" href="security.html">How security works</a>
+<div class="grid">
+<div class="card"><h3>Encrypted on device</h3><p>Records use AES-256-GCM with per-record keys. Plaintext passwords are never stored and never sent to our servers.</p></div>
+<div class="card"><h3>96 verification</h3><p>Viewing, deleting or exporting requires fresh PIN entry plus live MSR-4096 device verification. If verification fails, the action is blocked.</p></div>
+<div class="card"><h3>Fingerprint + PIN</h3><p>Unlock with fingerprint or PIN, automatic lock, and growing wait times after wrong PIN attempts.</p></div>
+<div class="card"><h3>Autofill &amp; backup</h3><p>Android autofill for saved logins and encrypted backup export and restore, verified before anything is overwritten.</p></div>
+</div>
+<div class="notice"><strong>Honest status:</strong> this is a working prototype, not a production release. Use test passwords only until the phone test, server-held company approval and independent audit are complete. No security guarantee is claimed.</div>
+<h2>Built in the open, core kept private</h2>
+<p>The public website and security policy are open. The vault core stays private. Read the <a href="security.html">security page</a>, <a href="privacy.html">privacy policy</a> and <a href="terms.html">terms</a> before testing.</p></main><footer><div><span>96 Digital Vault &amp; Security Controller · Powered by MSR-4096</span><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></footer></body></html>
