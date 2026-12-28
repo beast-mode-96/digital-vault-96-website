@@ -5,5 +5,6 @@
 - [x] Download section with v0.5 checksum and phone test steps
 - [x] Phone responsive layout, large touch buttons
 - [x] Internal links checked by script
-- [ ] Live GitHub Pages/custom domain (not enabled yet — readback only)
+- [x] Live GitHub Pages checked once 2026-12-24 (home live, prototype status honest); custom domain pending Sultan/domain decision
+- [x] Support page + nav/footer on all 6 pages; check_website.py gate passes 6/6
 - [ ] Public APK release asset (checksum published; release upload pending)
