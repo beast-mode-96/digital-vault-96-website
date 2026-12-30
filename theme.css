@@ -17,3 +17,39 @@ code{word-break:break-all;background:#0b1020;padding:2px 6px;border-radius:6px}
 footer{border-top:1px solid #232c52;color:#93a0cf}footer div{max-width:1080px;margin:auto;padding:24px 20px;display:flex;gap:16px;flex-wrap:wrap}
 footer a{color:#cdd6ff;text-decoration:none}
 @media(max-width:560px){main{padding-top:36px}.nav{gap:12px}.btn{display:block;text-align:center}}
+
+/* Device-first release experience; retain the 96 navy and gold identity. */
+:root{color-scheme:dark;--surface:#0d1729;--line:#293955;--muted:#c4cfe4;--accent:#f5c54c}
+body{background:#08111f;color:#f5f7fb}
+header{position:relative;background:#091322}
+.nav{gap:8px 18px}
+.nav .brand{font-size:1.04rem;color:#fff}
+.nav a:not(.brand){min-height:44px;display:flex;align-items:center;padding:4px 3px}
+.nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:8px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.skip-link{position:absolute;left:16px;top:10px;transform:translateY(-180%);z-index:10;background:var(--accent);color:#08111f;padding:12px;border-radius:6px}
+.skip-link:focus{transform:none}
+main{padding-top:48px}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:center;padding:30px 0 36px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.5rem);letter-spacing:-.045em;margin:18px 0;line-height:1.05}
+.lead{color:var(--muted);line-height:1.65}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.actions .btn{margin:0}
+.release-panel,.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.release-panel h2,.verifier h2{font-size:1.25rem;margin:0 0 12px}
+.release-state{color:var(--accent);font-size:1.3rem;font-weight:750;margin:10px 0}
+.release-panel p,.card p{color:var(--muted)}
+.release-panel hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;font:inherit;font-weight:750;cursor:pointer;background:var(--accent)}
+.btn:disabled{opacity:.65;cursor:wait}
+.btn.ghost{border-color:var(--accent);color:var(--accent)}
+.notice{background:#202418;color:#f5f0dc}
+.verifier{max-width:720px;margin:28px 0}
+.verifier form{display:grid;gap:10px}
+.verifier label{font-weight:650}
+.verifier input{width:100%;min-width:0;min-height:48px;padding:12px;border:1px solid var(--line);border-radius:8px;background:#08111f;color:#fff;font:inherit}
+.verifier button{justify-self:start}
+#verify-result{overflow-wrap:anywhere;color:var(--accent);font-weight:700}
+.fine-print{font-size:.9rem}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr);gap:22px;padding:10px 0 20px}.nav .brand{flex-basis:100%}.nav{padding:12px 16px}.actions{display:grid;grid-template-columns:1fr}.actions .btn{width:100%}main{padding:30px 16px 48px}.release-panel,.card{padding:20px}.btn{max-width:100%;white-space:normal}.verifier button{width:100%}}
