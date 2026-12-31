@@ -34,7 +34,11 @@ for page in PAGES:
     for href in re.findall(r'href="([^"]+)"', html):
         if href.startswith(("http://", "https://", "#", "mailto:")):
             continue
-        if not (ROOT / href.split("#")[0]).exists():
+        resolved_path = ROOT / pathlib.Path(href.split("#")[0].split("?")[0]).resolve()
+if not ROOT in resolved_path.parents and resolved_path != ROOT:
+    failures.append(f"{page}: broken internal link {href}")
+elif not resolved_path.exists():
+    failures.append(f"{page}: broken internal link {href}")
             failures.append(f"{page}: broken internal link {href}")
 
 print(f"pages checked: {len(PAGES)}/{len(PAGES)}")
